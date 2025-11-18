@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">DreamCycle</string>
+
+    <string name="onboarding_title_1">Suivez votre sommeil</string>
+    <string name="onboarding_desc_1">Enregistrez votre durée et qualité de sommeil pour mieux comprendre vos habitudes</string>
+    <string name="onboarding_title_2">Analysez vos progrès</string>
+    <string name="onboarding_desc_2">Visualisez vos tendances avec des graphiques détaillés et recevez des insights personnalisés</string>
+    <string name="onboarding_title_3">Améliorez vos nuits</string>
+    <string name="onboarding_desc_3">Recevez des rappels intelligents et des conseils pour optimiser votre routine de sommeil</string>
+    <string name="get_started">Commencer</string>
+    <string name="next">Suivant</string>
+    <string name="skip">Passer</string>
+
+    <!-- Navigation -->
+    <string name="dashboard">Tableau de bord</string>
+    <string name="goals">Objectifs</string>
+    <string name="tips">Conseils</string>
+    <string name="profile">Profil</string>
+
+    <!-- Authentication -->
+    <string name="login">Connexion</string>
+    <string name="signup">Inscription</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="full_name">Nom complet</string>
+    <string name="date_of_birth">Date de naissance</string>
+    <string name="forgot_password">Mot de passe oublié ?</string>
+    <string name="no_account">Pas de compte ?</string>
+    <string name="has_account">Déjà un compte ?</string>
+    <string name="age_validation_error">Vous devez avoir au moins 18 ans</string>
+
+    <!-- Dashboard -->
+    <string name="daily_summary">Résumé quotidien</string>
+    <string name="sleep_duration">Durée de sommeil</string>
+    <string name="sleep_quality">Qualité de sommeil</string>
+    <string name="last_night">La nuit dernière</string>
+    <string name="weekly_sleep">Sommeil hebdomadaire</string>
+    <string name="sleep_insights">Insights</string>
+    <string name="add_session">Ajouter une session</string>
+
+    <!-- Sleep Quality -->
+    <string name="quality_poor">Mauvaise</string>
+    <string name="quality_fair">Moyenne</string>
+    <string name="quality_good">Bonne</string>
+    <string name="quality_very_good">Très bonne</string>
+    <string name="quality_excellent">Excellente</string>
+
+    <!-- Goals -->
+    <string name="set_goal">Définir un objectif</string>
+    <string name="target_duration">Durée cible (heures)</string>
+    <string name="target_quality">Qualité cible</string>
+    <string name="progress">Progression</string>
+    <string name="goal_achieved">Objectif atteint</string>
+    <string name="goal_not_achieved">Objectif non atteint</string>
+
+    <!-- Tips -->
+    <string name="sleep_tips">Conseils sommeil</string>
+    <string name="tip_screens">Éteins les écrans 30 min avant le coucher</string>
+    <string name="tip_temperature">Maintiens une température fraîche</string>
+    <string name="tip_routine">Garde une routine régulière</string>
+    <string name="tip_caffeine">Évite la caféine le soir</string>
+    <string name="share_tip">Partager ce conseil</string>
+
+    <!-- Profile -->
+    <string name="settings">Paramètres</string>
+    <string name="notifications">Notifications</string>
+    <string name="language">Langue</string>
+    <string name="tracking_mode">Mode de suivi</string>
+    <string name="automatic">Automatique</string>
+    <string name="manual">Manuel</string>
+    <string name="logout">Déconnexion</string>
+
+    <!-- Notifications -->
+    <string name="bedtime_reminder_title">🌙 Il est l\'heure de dormir!</string>
+    <string name="bedtime_reminder_message">Votre routine de sommeil vous attend</string>
+    <string name="wakeup_reminder_title">☀️ Bon réveil!</string>
+    <string name="wakeup_reminder_message">Comment avez-vous dormi cette nuit?</string>
+
+    <!-- Common -->
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+    <string name="delete">Supprimer</string>
+    <string name="edit">Modifier</string>
+    <string name="loading">Chargement...</string>
+    <string name="error">Erreur</string>
+    <string name="success">Succès</string>
+    <string name="retry">Réessayer</string>
+</resources>

@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">تتبع النوم</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">تابع نومك</string>
+    <string name="onboarding_desc_1">سجل مدة ونوعية نومك لفهم عاداتك بشكل أفضل</string>
+    <string name="onboarding_title_2">حلل تقدمك</string>
+    <string name="onboarding_desc_2">شاهد اتجاهاتك مع رسوم بيانية مفصلة وتلقى رؤى مخصصة</string>
+    <string name="onboarding_title_3">حسن لياليك</string>
+    <string name="onboarding_desc_3">تلقى تذكيرات ذكية ونصائح لتحسين روتين نومك</string>
+    <string name="get_started">ابدأ</string>
+    <string name="next">التالي</string>
+    <string name="skip">تخطي</string>
+
+    <!-- Navigation -->
+    <string name="dashboard">لوحة القيادة</string>
+    <string name="goals">الأهداف</string>
+    <string name="tips">نصائح</string>
+    <string name="profile">الملف الشخصي</string>
+
+    <!-- Authentication -->
+    <string name="login">تسجيل الدخول</string>
+    <string name="signup">إنشاء حساب</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="full_name">الاسم الكامل</string>
+    <string name="date_of_birth">تاريخ الميلاد</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="no_account">ليس لديك حساب؟</string>
+    <string name="has_account">لديك حساب بالفعل؟</string>
+    <string name="age_validation_error">يجب أن يكون عمرك 18 سنة على الأقل</string>
+
+    <!-- Dashboard -->
+    <string name="daily_summary">ملخص اليومي</string>
+    <string name="sleep_duration">مدة النوم</string>
+    <string name="sleep_quality">جودة النوم</string>
+    <string name="last_night">الليلة الماضية</string>
+    <string name="weekly_sleep">النوم الأسبوعي</string>
+    <string name="sleep_insights">رؤى</string>
+    <string name="add_session">إضافة جلسة</string>
+
+    <!-- Sleep Quality -->
+    <string name="quality_poor">ضعيفة</string>
+    <string name="quality_fair">متوسطة</string>
+    <string name="quality_good">جيدة</string>
+    <string name="quality_very_good">جيدة جدا</string>
+    <string name="quality_excellent">ممتازة</string>
+
+    <!-- Goals -->
+    <string name="set_goal">تعيين هدف</string>
+    <string name="target_duration">المدة المستهدفة (ساعات)</string>
+    <string name="target_quality">الجودة المستهدفة</string>
+    <string name="progress">التقدم</string>
+    <string name="goal_achieved">الهدف محقق</string>
+    <string name="goal_not_achieved">الهدف غير محقق</string>
+
+    <!-- Tips -->
+    <string name="sleep_tips">نصائح النوم</string>
+    <string name="tip_screens">أوقف الشاشات قبل 30 دقيقة من النوم</string>
+    <string name="tip_temperature">حافظ على درجة حرارة منخفضة</string>
+    <string name="tip_routine">حافظ على روتين منتظم</string>
+    <string name="tip_caffeine">تجنب الكافيين في المساء</string>
+    <string name="share_tip">مشاركة هذه النصيحة</string>
+
+    <!-- Profile -->
+    <string name="settings">الإعدادات</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="language">اللغة</string>
+    <string name="tracking_mode">وضع التتبع</string>
+    <string name="automatic">تلقائي</string>
+    <string name="manual">يدوي</string>
+    <string name="logout">تسجيل الخروج</string>
+
+    <!-- Notifications -->
+    <string name="bedtime_reminder_title">🌙 حان وقت النوم!</string>
+    <string name="bedtime_reminder_message">روتين نومك في انتظارك</string>
+    <string name="wakeup_reminder_title">☀️ صباح الخير!</string>
+    <string name="wakeup_reminder_message">كيف نمت الليلة الماضية؟</string>
+
+    <!-- Common -->
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="loading">جاري التحميل...</string>
+    <string name="error">خطأ</string>
+    <string name="success">نجاح</string>
+    <string name="retry">إعادة المحاولة</string>
+</resources>

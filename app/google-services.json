@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "556654830608",
+    "project_id": "dreamcycle-1c30d",
+    "storage_bucket": "dreamcycle-1c30d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556654830608:android:2936a3326fcb28152d1695",
+        "android_client_info": {
+          "package_name": "com.example.dreamCycle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzjlzx8aUgexff3FTzZ_Tbu9GDwnrfMWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

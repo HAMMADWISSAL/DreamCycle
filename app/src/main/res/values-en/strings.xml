@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">SleepTracker</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Track Your Sleep</string>
+    <string name="onboarding_desc_1">Record your sleep duration and quality to better understand your habits</string>
+    <string name="onboarding_title_2">Analyze Your Progress</string>
+    <string name="onboarding_desc_2">Visualize your trends with detailed charts and receive personalized insights</string>
+    <string name="onboarding_title_3">Improve Your Nights</string>
+    <string name="onboarding_desc_3">Receive smart reminders and tips to optimize your sleep routine</string>
+    <string name="get_started">Get Started</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+
+    <!-- Navigation -->
+    <string name="dashboard">Dashboard</string>
+    <string name="goals">Goals</string>
+    <string name="tips">Tips</string>
+    <string name="profile">Profile</string>
+
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="has_account">Already have an account?</string>
+    <string name="age_validation_error">You must be at least 18 years old</string>
+
+    <!-- Dashboard -->
+    <string name="daily_summary">Daily Summary</string>
+    <string name="sleep_duration">Sleep Duration</string>
+    <string name="sleep_quality">Sleep Quality</string>
+    <string name="last_night">Last Night</string>
+    <string name="weekly_sleep">Weekly Sleep</string>
+    <string name="sleep_insights">Insights</string>
+    <string name="add_session">Add Session</string>
+
+    <!-- Sleep Quality -->
+    <string name="quality_poor">Poor</string>
+    <string name="quality_fair">Fair</string>
+    <string name="quality_good">Good</string>
+    <string name="quality_very_good">Very Good</string>
+    <string name="quality_excellent">Excellent</string>
+
+    <!-- Goals -->
+    <string name="set_goal">Set Goal</string>
+    <string name="target_duration">Target Duration (hours)</string>
+    <string name="target_quality">Target Quality</string>
+    <string name="progress">Progress</string>
+    <string name="goal_achieved">Goal Achieved</string>
+    <string name="goal_not_achieved">Goal Not Achieved</string>
+
+    <!-- Tips -->
+    <string name="sleep_tips">Sleep Tips</string>
+    <string name="tip_screens">Turn off screens 30 min before bed</string>
+    <string name="tip_temperature">Maintain a cool temperature</string>
+    <string name="tip_routine">Keep a regular routine</string>
+    <string name="tip_caffeine">Avoid caffeine in the evening</string>
+    <string name="share_tip">Share this tip</string>
+
+    <!-- Profile -->
+    <string name="settings">Settings</string>
+    <string name="notifications">Notifications</string>
+    <string name="language">Language</string>
+    <string name="tracking_mode">Tracking Mode</string>
+    <string name="automatic">Automatic</string>
+    <string name="manual">Manual</string>
+    <string name="logout">Logout</string>
+
+    <!-- Notifications -->
+    <string name="bedtime_reminder_title">🌙 Time to sleep!</string>
+    <string name="bedtime_reminder_message">Your sleep routine is waiting for you</string>
+    <string name="wakeup_reminder_title">☀️ Good morning!</string>
+    <string name="wakeup_reminder_message">How did you sleep last night?</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="loading">Loading...</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="retry">Retry</string>
+</resources>

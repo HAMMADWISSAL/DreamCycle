@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.dreamCycle" parent="Theme.Material3.DayNight">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/blue_40</item>
+        <item name="colorPrimaryContainer">@color/blue_30</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/blue_30</item>
+        <item name="colorSecondaryContainer">@color/blue_20</item>
+        <item name="colorOnSecondary">@color/dark_gray</item>
+        <item name="colorTertiary">@color/green</item>
+        <item name="colorTertiaryContainer">@color/light_gray</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorError">@color/red</item>
+        <item name="colorErrorContainer">@color/light_gray</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorOnErrorContainer">@color/red</item>
+        <item name="colorBackground">@color/white</item>
+        <item name="colorOnBackground">@color/dark_gray</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/dark_gray</item>
+        <item name="colorSurfaceVariant">@color/light_gray</item>
+        <item name="colorOnSurfaceVariant">@color/dark_gray</item>
+        <item name="colorOutline">@color/light_gray</item>
+        <item name="colorOnSurfaceInverse">@color/white</item>
+        <item name="colorSurfaceInverse">@color/dark_gray</item>
+        <item name="colorPrimaryInverse">@color/white</item>
+    </style>
+
+    <style name="Theme.dreamCycle" parent="Base.Theme.dreamCycle" />
+
+    <style name="Theme.dreamCycle.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/blue_gradient_start</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="postSplashScreenTheme">@style/Theme.dreamCycle</item>
+    </style>
+</resources>
