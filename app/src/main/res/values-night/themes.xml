@@ -1,7 +1,7 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
 
     <!-- Dark mode base theme -->
-    <style name="Base.Theme.dreamCycle" parent="Theme.Material3.DayNight">
+    <style name="Base.Theme.dreamCycle" parent="Theme.Material3.Dark">
 
         <!-- Primary Colors (darker tones) -->
         <item name="colorPrimary">@color/blue_20</item>

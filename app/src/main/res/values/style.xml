@@ -1,12 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
 
     <!-- Base application theme for the DreamCycle app. -->
     <style name="Theme.DreamCycle" parent="Theme.Material3.DayNight.NoActionBar">
-        <!--
-            Customize your app's theme here.
-            You can define primary, secondary, and other colors.
-            For example:
-        -->
         <item name="colorPrimary">@color/blue_40</item>
         <item name="colorPrimaryContainer">@color/blue_30</item>
         <item name="colorOnPrimary">@color/white</item>
@@ -15,7 +11,7 @@
 
         <!-- Status bar styling -->
         <item name="android:statusBarColor">?attr/colorPrimary</item>
-        <item name="android:windowLightStatusBar" >true</item>
+        <item name="android:windowLightStatusBar">true</item>
     </style>
 
     <!-- Splash Screen Theme for DreamCycle -->
@@ -26,17 +22,5 @@
         <item name="postSplashScreenTheme">@style/Theme.DreamCycle</item>
     </style>
 
-    <!--
-        If you need custom button styles, define them here.
-        These will work now because the main theme is correctly set.
-    -->
-    <style name="Widget.DreamCycle.Button" parent="Widget.Material3.Button">
-        <item name="backgroundTint">@color/white</item>
-        <item name="android:textColor">@color/blue_40</item>
-    </style>
-
-    <style name="Widget.DreamCycle.TextButton" parent="Widget.Material3.TextButton">
-        <item name="android:textColor">@color/white</item>
-    </style>
 
 </resources>

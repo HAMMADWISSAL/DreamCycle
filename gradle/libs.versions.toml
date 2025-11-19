@@ -16,6 +16,7 @@ ext-junit = "1.1.5"
 espresso-core = "3.5.1"
 firebaseAuthKtx = "24.0.1"
 firebaseFirestoreKtx = "26.0.2"
+hiltWork = "1.3.0"
 
 [libraries]
 # AndroidX
@@ -75,6 +76,7 @@ androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", vers
 androidx-compose-ui-test-junit4 = { module = "androidx.compose.ui:ui-test-junit4" }
 androidx-compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
 androidx-compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest" }
+androidx-hilt-work = { group = "androidx.hilt", name = "hilt-work", version.ref = "hiltWork" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

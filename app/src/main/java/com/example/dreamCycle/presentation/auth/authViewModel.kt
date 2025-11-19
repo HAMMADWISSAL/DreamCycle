@@ -33,14 +33,13 @@ class AuthViewModel @Inject constructor(
         _uiState.value = AuthUiState.Loading
 
         viewModelScope.launch {
-            when (val result = authService.signUp(email, password, displayName, dateOfBirth)) {
-                is Result.Success -> {
-                    _uiState.value = AuthUiState.Success(result.data)
+            authService.signUp(email, password, displayName, dateOfBirth)
+                .onSuccess { user ->
+                    _uiState.value = AuthUiState.Success(user)
                 }
-                is Result.Failure -> {
-                    _uiState.value = AuthUiState.Error(result.exception.message ?: "Erreur")
+                .onFailure { e ->
+                    _uiState.value = AuthUiState.Error(e.message ?: "Erreur d'inscription")
                 }
-            }
         }
     }
 
@@ -48,15 +47,19 @@ class AuthViewModel @Inject constructor(
         _uiState.value = AuthUiState.Loading
 
         viewModelScope.launch {
-            when (val result = authService.signIn(email, password)) {
-                is Result.Success -> {
-                    _uiState.value = AuthUiState.Success(result.data)
+            authService.signIn(email, password)
+                .onSuccess { user ->
+                    _uiState.value = AuthUiState.Success(user)
                 }
-            }
+                .onFailure { e ->
+                    _uiState.value = AuthUiState.Error(e.message ?: "Erreur de connexion")
+                }
         }
     }
 }
 
+
+// The rest of your file remains the same
 sealed class AuthUiState {
     object Idle : AuthUiState()
     object Loading : AuthUiState()

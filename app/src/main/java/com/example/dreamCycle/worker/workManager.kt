@@ -1,16 +1,27 @@
-package com.example.dreamCycle.worker
+package com.example.dreamcycle.worker
 
 import android.content.Context
+import android.os.Build
+import androidx.annotation.RequiresApi
+import androidx.hilt.work.HiltWorker
 import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
 import com.example.dreamcycle.notification.DreamCycleNotificationManager
+import com.example.dreamcycle.domain.repository.SleepRepository // <-- IMPORT
+import dagger.assisted.Assisted
+import dagger.assisted.AssistedInject
 import kotlinx.coroutines.delay
 
-class BedtimeReminderWorker(
-    context: Context,
-    params: WorkerParameters
+// Note: Simple workers without dependencies don't strictly need to be HiltWorkers,
+// but it's good practice for consistency.
+
+@HiltWorker
+class BedtimeReminderWorker @AssistedInject constructor(
+    @Assisted context: Context,
+    @Assisted params: WorkerParameters
 ) : CoroutineWorker(context, params) {
 
+    @RequiresApi(Build.VERSION_CODES.O)
     override suspend fun doWork(): Result {
         return try {
             DreamCycleNotificationManager(applicationContext).showBedtimeReminder()
@@ -21,11 +32,13 @@ class BedtimeReminderWorker(
     }
 }
 
-class WakeupReminderWorker(
-    context: Context,
-    params: WorkerParameters
+@HiltWorker
+class WakeupReminderWorker @AssistedInject constructor(
+    @Assisted context: Context,
+    @Assisted params: WorkerParameters
 ) : CoroutineWorker(context, params) {
 
+    @RequiresApi(Build.VERSION_CODES.O)
     override suspend fun doWork(): Result {
         return try {
             DreamCycleNotificationManager(applicationContext).showWakeupReminder()
@@ -36,20 +49,24 @@ class WakeupReminderWorker(
     }
 }
 
-class SmartWakeupWorker(
-    context: Context,
-    params: WorkerParameters
+
+@HiltWorker
+class SmartWakeupWorker @AssistedInject constructor(
+    @Assisted context: Context,
+    @Assisted params: WorkerParameters
 ) : CoroutineWorker(context, params) {
 
+    // You could also inject the repository here if the calculation
+    // needs to check historical sleep data.
+
+    @RequiresApi(Build.VERSION_CODES.O)
     override suspend fun doWork(): Result {
+        // ... (The logic inside doWork remains the same)
         return try {
             val bedtime = inputData.getLong("bedtime", 0L)
             val minSleepHours = inputData.getInt("min_sleep_hours", 6)
 
-            // Calculate optimal wakeup time (in a real app, this would use sleep cycle detection)
             val optimalWakeupTime = calculateOptimalWakeupTime(bedtime, minSleepHours)
-
-            // Wait until optimal wakeup time
             val now = System.currentTimeMillis()
             if (optimalWakeupTime > now) {
                 delay(optimalWakeupTime - now)
@@ -62,37 +79,33 @@ class SmartWakeupWorker(
         }
     }
 
+    // ... (calculateOptimalWakeupTime logic remains the same)
     private fun calculateOptimalWakeupTime(bedtime: Long, minSleepHours: Int): Long {
-        // Simple algorithm: wake up after completing sleep cycles (90 minutes each)
         val minSleepMillis = minSleepHours * 60 * 60 * 1000L
-        val cycleDuration = 90 * 60 * 1000L // 90 minutes in milliseconds
-
-        // Calculate how many complete cycles fit in the sleep period
+        val cycleDuration = 90 * 60 * 1000L
         val completeCycles = (minSleepMillis / cycleDuration).toInt()
-        val optimalSleepTime = bedtime + (completeCycles * cycleDuration)
-
-        return optimalSleepTime
+        return bedtime + (completeCycles * cycleDuration)
     }
 }
 
-class SleepAnalysisWorker(
-    context: Context,
-    params: WorkerParameters
+@HiltWorker
+class SleepAnalysisWorker @AssistedInject constructor(
+    @Assisted context: Context,
+    @Assisted params: WorkerParameters,
+    // FIXED: Inject the repository
+    private val repository: SleepRepository
 ) : CoroutineWorker(context, params) {
 
     override suspend fun doWork(): Result {
         return try {
-            // Analyze sleep patterns and generate insights
-            analyzeSleepPatterns()
+            // FIXED: Call the repository's analysis function
+            repository.analyzeSleepPatterns()
             Result.success()
         } catch (e: Exception) {
-            Result.retry()
+            // It's often better to fail here so the work isn't retried indefinitely
+            // if there's a persistent data issue.
+            Result.failure()
         }
     }
-
-    private suspend fun analyzeSleepPatterns() {
-        // This would analyze sleep data and generate insights
-        // For now, we'll just simulate the analysis
-        delay(1000) // Simulate analysis time
-    }
+    // The local analyzeSleepPatterns function is no longer needed
 }

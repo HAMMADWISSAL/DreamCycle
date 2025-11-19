@@ -1,57 +1,23 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    xml
-    <style name="Theme.dreamCycle" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="windowSplashScreenBackground">@color/background_color</item>
-        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
-        <item name="postSplashScreenTheme">@style/Theme.dreamCycle</item>
+
+    <!-- Base application theme for the DreamCycle app. -->
+    <style name="Theme.DreamCycle" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+
+        <!-- Status bar styling -->
+        <item name="android:statusBarColor">@color/purple_500</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 
-    <!-- Base application theme -->
-    <style name="Base.Theme.dreamCycle" parent="Theme.Material3.DayNight">
-
-        <!-- Colors -->
-        <item name="colorPrimary">@color/blue_40</item>
-        <item name="colorPrimaryContainer">@color/blue_30</item>
-        <item name="colorOnPrimary">@color/white</item>
-
-        <item name="colorSecondary">@color/blue_30</item>
-        <item name="colorSecondaryContainer">@color/blue_20</item>
-        <item name="colorOnSecondary">@color/dark_gray</item>
-
-        <item name="colorTertiary">@color/green</item>
-        <item name="colorTertiaryContainer">@color/light_gray</item>
-        <item name="colorOnTertiary">@color/white</item>
-
-        <item name="colorError">@color/red</item>
-        <item name="colorErrorContainer">@color/light_gray</item>
-        <item name="colorOnError">@color/white</item>
-        <item name="colorOnErrorContainer">@color/red</item>
-
-        <item name="backgroundColor">@color/white</item>
-        <item name="colorOnBackground">@color/dark_gray</item>
-        <item name="colorSurface">@color/white</item>
-        <item name="colorOnSurface">@color/dark_gray</item>
-
-        <item name="colorSurfaceVariant">@color/light_gray</item>
-        <item name="colorOnSurfaceVariant">@color/dark_gray</item>
-        <item name="colorOutline">@color/light_gray</item>
-
-        <item name="colorSurfaceInverse">@color/dark_gray</item>
-        <item name="colorOnSurfaceInverse">@color/white</item>
-        <item name="colorPrimaryInverse">@color/white</item>
-
-        <!-- Status bar (optional, recommended) -->
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:windowLightStatusBar">true</item>
-    </style>
-
-
-    <!-- Splash Screen -->
+    <!-- Splash Screen Theme for DreamCycle -->
     <style name="Theme.App.Starting" parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">@color/blue_gradient_start</item>
-        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenBackground">@color/purple_200</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
         <item name="windowSplashScreenAnimationDuration">1000</item>
-        <item name="postSplashScreenTheme">@style/Theme.dreamCycle</item>
+        <item name="postSplashScreenTheme">@style/Theme.DreamCycle</item>
     </style>
 
 </resources>

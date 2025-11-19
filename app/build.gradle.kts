@@ -79,9 +79,11 @@ plugins {
         // Lifecycle
         implementation(libs.androidx.lifecycle.viewmodel.compose)
         implementation(libs.androidx.lifecycle.runtime.compose)
+        implementation("com.google.android.material:material:1.10.0")
         implementation("androidx.core:core-splashscreen:1.0.1")
         // Hilt
         implementation(libs.hilt.android)
+        implementation(libs.androidx.hilt.work)
         kapt(libs.hilt.compiler)
         implementation(libs.androidx.hilt.navigation.compose)
 

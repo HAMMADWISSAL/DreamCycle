@@ -5,8 +5,11 @@ import android.R
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.content.Context
+import android.os.Build
+import androidx.annotation.RequiresApi
 import androidx.core.app.NotificationCompat
 
+@RequiresApi(Build.VERSION_CODES.O)
 class DreamCycleNotificationManager(private val context: Context) {
 
     private val notificationManager =
@@ -16,6 +19,7 @@ class DreamCycleNotificationManager(private val context: Context) {
         createNotificationChannels()
     }
 
+    @RequiresApi(Build.VERSION_CODES.O)
     private fun createNotificationChannels() {
         val bedtimeChannel = NotificationChannel(
             "dreamcycle_bedtime",

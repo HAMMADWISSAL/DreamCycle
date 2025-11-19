@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for dark mode. -->
+    <!-- It automatically inherits from the base Theme.DreamCycle and applies dark mode colors. -->
+    <!-- You can override specific attributes for dark mode if needed. --><!--
+    <style name="Theme.DreamCycle" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/my_dark_primary</item>
+    </style>
+    -->
+</resources>

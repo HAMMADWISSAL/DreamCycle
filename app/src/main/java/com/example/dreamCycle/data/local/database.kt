@@ -5,7 +5,7 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 import android.content.Context
-import com.example.dreamCycle.data.local.entity.SleepSessionEntity
+import com.example.dreamcycle.data.local.entity.SleepSessionEntity
 import com.example.dreamcycle.data.local.doa.SleepSessionDao
 
 @Database(

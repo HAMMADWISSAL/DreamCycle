@@ -1,4 +1,4 @@
-package com.example.dreamCycle.presentation.navigation
+package com.example.dreamcycle.presentation.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController

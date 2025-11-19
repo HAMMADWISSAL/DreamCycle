@@ -3,9 +3,8 @@ package com.example.dreamcycle.presentation.compenent.animations
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
-import com.airbnb.lottie.Lottie
 import com.airbnb.lottie.compose.*
-import com.example.dreamCycle.R // Import your project's R file
+import com.example.dreamCycle.R // <-- Make sure this import is present
 
 @Composable
 fun LottieAnimation(
@@ -21,7 +20,7 @@ fun LottieAnimation(
         iterations = iterations
     )
 
-    Lottie( // The composable is named Lottie, not LottieAnimation
+    LottieAnimation(
         composition = composition,
         progress = { progress },
         modifier = modifier
@@ -31,8 +30,8 @@ fun LottieAnimation(
 @Composable
 fun LoadingAnimation(modifier: Modifier = Modifier) {
     LottieAnimation(
-        // This will now correctly resolve to your local file
-        animationRes = R.raw.loading_animation,
+        // Use the new resource from your app's 'raw' folder
+        animationRes = R.raw.loading_animation, // FIXED
         modifier = modifier
     )
 }
@@ -40,8 +39,8 @@ fun LoadingAnimation(modifier: Modifier = Modifier) {
 @Composable
 fun MoonAnimation(modifier: Modifier = Modifier) {
     LottieAnimation(
-        // This will now correctly resolve to your local file
-        animationRes = R.raw.moon_stars,
+        // You'll do the same for the moon animation
+        animationRes = R.raw.moon_stars, // Replace with your moon animation file
         modifier = modifier
     )
 }
