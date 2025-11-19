@@ -1,5 +1,7 @@
-package com.example.dreamCycle.notification
+package com.example.dreamcycle.notification
 
+//noinspection SuspiciousImport
+import android.R
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.content.Context
@@ -38,7 +40,7 @@ class DreamCycleNotificationManager(private val context: Context) {
 
     fun showBedtimeReminder() {
         val notification = NotificationCompat.Builder(context, "dreamcycle_bedtime")
-            .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
+            .setSmallIcon(R.drawable.ic_lock_idle_alarm)
             .setContentTitle("🌙 dreamCycle - Cycle optimal")
             .setContentText("Votre cycle de sommeil commence bientôt")
             .setAutoCancel(true)
@@ -49,7 +51,7 @@ class DreamCycleNotificationManager(private val context: Context) {
 
     fun showSmartWakeup() {
         val notification = NotificationCompat.Builder(context, "dreamcycle_wakeup")
-            .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
+            .setSmallIcon(R.drawable.ic_lock_idle_alarm)
             .setContentTitle("☀️ dreamCycle - Réveil optimal!")
             .setContentText("Réveillez-vous en pleine forme!")
             .setAutoCancel(true)

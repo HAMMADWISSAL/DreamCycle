@@ -1,4 +1,4 @@
-package com.example.dreamCycle.presentation.screens
+package com.example.dreamcycle.presentation.screens
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*

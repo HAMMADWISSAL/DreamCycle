@@ -1,7 +1,4 @@
-package com.example.dreamCycle.presentation.screens.dashboard
-
-
-
+package com.example.dreamcycle.presentation.screens.dashboard
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -14,11 +11,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
-import com.example.dreamCycle.presentation.viewModel.SleepTrackerViewModel
+import com.example.dreamcycle.domain.model.WeeklySleepData
 
 @Composable
 fun DashboardScreen(
-    viewModel: SleepTrackerViewModel = hiltViewModel(),
+    viewModel: Modifier = hiltViewModel(),
     modifier: Modifier = Modifier
 ) {
     val uiState by viewModel.uiState.collectAsState()

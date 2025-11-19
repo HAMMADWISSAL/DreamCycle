@@ -1,4 +1,4 @@
-package com.example.dreamCycle.data.local
+package com.example.dreamcycle.data.local
 
 import androidx.room.TypeConverter
 import java.time.LocalDate

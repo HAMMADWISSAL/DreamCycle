@@ -1,9 +1,9 @@
 [versions]
 agp = "8.1.2"
 kotlin = "1.9.10"
-compileSdk = "34"
+compileSdk = "36"
 minSdk = "24"
-targetSdk = "34"
+targetSdk = "36"
 
 core-ktx = "1.12.0"
 lifecycle-runtime-ktx = "2.7.0"
@@ -14,6 +14,8 @@ compose-compiler = "1.5.4"
 junit = "4.13.2"
 ext-junit = "1.1.5"
 espresso-core = "3.5.1"
+firebaseAuthKtx = "24.0.1"
+firebaseFirestoreKtx = "26.0.2"
 
 [libraries]
 # AndroidX
@@ -62,9 +64,8 @@ androidx-datastore-preferences = { module = "androidx.datastore:datastore-prefer
 material = { module = "com.google.android.material:material", version = "1.11.0" }
 
 # Firebase
+# Firebase
 firebase-bom = { module = "com.google.firebase:firebase-bom", version = "32.7.0" }
-firebase-auth-ktx = { module = "com.google.firebase:firebase-auth-ktx" }
-firebase-firestore-ktx = { module = "com.google.firebase:firebase-firestore-ktx" }
 firebase-ui-auth = { module = "com.firebaseui:firebase-ui-auth", version = "8.0.2" }
 
 # Tests

@@ -1,9 +1,16 @@
-package com.example.dreamCycle.presentation.screens
+package com.example.dreamcycle.presentation.screens
 
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
 import androidx.navigation.NavController
-import com.example.dreamCycle.presentation.screens.dashboard.DashboardScreen
+import com.example.dreamcycle.presentation.screens.dashboard.DashboardScreen
 
 @Composable
 fun MainScreen(navController: NavController) {

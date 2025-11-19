@@ -1,5 +1,7 @@
-package com.example.dreamCycle.data.auth
+package com.example.dreamcycle.data.auth
 
+import android.os.Build
+import androidx.annotation.RequiresApi
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.FirebaseUser
 import com.google.firebase.firestore.FirebaseFirestore
@@ -44,6 +46,7 @@ class AuthService @Inject constructor(
         }
     }
 
+    @RequiresApi(Build.VERSION_CODES.O)
     suspend fun signIn(email: String, password: String): Result<UserData> {
         return try {
             val authResult = auth.signInWithEmailAndPassword(email, password).await()

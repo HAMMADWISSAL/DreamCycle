@@ -1,9 +1,9 @@
-package com.example.dreamCycle.presentation.auth
+package com.example.dreamcycle.presentation.auth
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.dreamCycle.data.auth.AuthService
-import com.example.dreamCycle.data.auth.UserData
+import com.example.dreamcycle.data.auth.AuthService
+import com.example.dreamcycle.data.auth.UserData
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

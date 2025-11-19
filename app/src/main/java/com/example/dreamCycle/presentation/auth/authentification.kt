@@ -1,4 +1,4 @@
-package com.example.dreamCycle.presentation.auth
+package com.example.dreamcycle.presentation.auth
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.text.KeyboardOptions

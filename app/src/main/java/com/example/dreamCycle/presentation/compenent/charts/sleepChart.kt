@@ -1,4 +1,4 @@
-package com.example.dreamCycle.presentation.compenent.charts
+package com.example.dreamcycle.presentation.compenent.charts
 
 import android.content.Context
 import android.graphics.Color
@@ -11,7 +11,9 @@ import com.github.mikephil.charting.components.XAxis
 import com.github.mikephil.charting.data.BarData
 import com.github.mikephil.charting.data.BarDataSet
 import com.github.mikephil.charting.data.BarEntry
-import com.example.dreamCycle.domain.model.WeeklySleepData
+import com.example.dreamcycle.domain.model.WeeklySleepData
+import com.github.mikephil.charting.data.LineData
+import com.github.mikephil.charting.data.LineDataSet
 
 @Composable
 fun SleepDurationChart(

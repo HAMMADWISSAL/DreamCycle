@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/gradient_background"
-    tools:context=".presentation.screens.OnboardingFragment">
+    tools:context="com.example.dreamcycle.OnboardingActivity">
 
     <androidx.viewpager2.widget.ViewPager2
         android:id="@+id/onboardingViewPager"
@@ -50,7 +50,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="@string/skip"
-            style="@style/Widget.SleepTracker.TextButton" />
+            style="@style/Widget.DreamCycle.Button" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/nextButton"
@@ -59,7 +59,7 @@
             android:layout_marginStart="16dp"
             android:layout_weight="1"
             android:text="@string/next"
-            style="@style/Widget.SleepTracker.Button" />
+            style="@style/Widget.DreamCycle.Button" />
 
     </LinearLayout>
 

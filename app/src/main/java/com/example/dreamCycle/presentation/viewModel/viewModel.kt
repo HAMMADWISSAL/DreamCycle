@@ -1,12 +1,15 @@
-package com.example.dreamCycle.presentation.viewModel
+package com.example.dreamcycle.presentation.viewModel
 
 import android.os.Build
 import androidx.annotation.RequiresApi
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.dreamCycle.domain.model.*
-import com.example.dreamCycle.domain.repository.SleepRepository
+import com.example.dreamcycle.domain.model.*
+import com.example.dreamcycle.domain.repository.SleepRepository
 import com.example.dreamCycle.worker.ReminderScheduler
+import com.example.dreamcycle.domain.model.DreamCycleState
+import com.example.dreamcycle.domain.model.SleepGoal
+import com.example.dreamcycle.domain.model.SleepSession
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -14,6 +17,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.time.LocalDateTime
+import java.time.ZoneOffset
 import javax.inject.Inject
 
 @HiltViewModel
@@ -95,7 +99,7 @@ class DreamCycleViewModel @Inject constructor(
 
     @RequiresApi(Build.VERSION_CODES.O)
     fun scheduleSmartWakeup(bedtime: LocalDateTime, minSleepHours: Int = 6) {
-        reminderScheduler.scheduleSmartWakeup(bedtime.toEpochSecond(java.time.ZoneOffset.UTC) * 1000, minSleepHours)
+        reminderScheduler.scheduleSmartWakeup(bedtime.toEpochSecond(ZoneOffset.UTC) * 1000, minSleepHours)
     }
 
     fun calculateOptimalWakeup(bedtime: LocalDateTime): LocalDateTime {

@@ -1,12 +1,12 @@
-package com.example.dreamCycle.data.local
+package com.example.dreamcycle.data.local
 
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 import android.content.Context
-import com.example.dreamCycle.data.local.dao.SleepSessionDao
 import com.example.dreamCycle.data.local.entity.SleepSessionEntity
+import com.example.dreamcycle.data.local.doa.SleepSessionDao
 
 @Database(
     entities = [SleepSessionEntity::class],
